@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8" />
+    <title>Sprawdź IP (AbuseIPDB)</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <h1>Sprawdź IP przez AbuseIPDB</h1>
+
+    <div id="rateInfo" class="rate-info" style="display:none;"></div>
+
+    <div class="container">
+        <div class="left-panel">
+            <form id="ipForm">
+                <textarea name="iplist" id="iplist" placeholder="Np. 12 1.2.3.4"></textarea><br /><br />
+                <button type="submit">Sprawdź</button><br /><br />
+            </form>
+
+            <h2>Wyniki:</h2>
+            <div id="results"></div>
+        </div>
+
+        <div class="right-panel">
+            <h2>Blokada .htaccess</h2>
+            <pre id="blockCode" readonly></pre>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
